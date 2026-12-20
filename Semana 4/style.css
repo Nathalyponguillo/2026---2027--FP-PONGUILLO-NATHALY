@@ -1,0 +1,187 @@
+/* ESTILOS GENERALES */
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 85px;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f6f1eb;
+    color: #2f2f2f;
+    line-height: 1.6;
+}
+
+/* ENCABEZADO */
+
+.encabezado-principal {
+    background: #8b3a62;
+    color: white;
+}
+
+.encabezado-principal h1 {
+    margin-bottom: 10px;
+}
+
+.encabezado-principal p {
+    font-size: 1.1rem;
+}
+
+/* NAVEGACIÓN */
+
+.nav-personalizado {
+    background: #6d2b4c;
+}
+
+.navbar-brand {
+    color: white;
+}
+
+.nav-link {
+    color: white;
+    margin: 0 8px;
+}
+
+.nav-link:hover,
+.nav-link:focus {
+    color: #ffd6e8;
+}
+
+/* SECCIONES */
+
+.caja-contenido {
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 4px 16px rgba(0,0,0,0.08);
+}
+
+.titulo-seccion {
+    color: #8b3a62;
+    font-weight: bold;
+}
+
+/* INICIO */
+
+.seccion-hero {
+    background: #fce7f0;
+    border-radius: 15px;
+}
+
+.seccion-hero h2 {
+    color: #8b3a62;
+    font-weight: bold;
+}
+
+/* BOTONES */
+
+.btn-fashion {
+    background: #8b3a62;
+    color: white;
+    border: 1px solid #8b3a62;
+    border-radius: 8px;
+    transition: 0.3s;
+}
+
+.btn-fashion:hover,
+.btn-fashion:focus {
+    background: #6d2b4c;
+    color: white;
+    border-color: #6d2b4c;
+    transform: translateY(-2px);
+}
+
+/* IMÁGENES */
+
+.img-fluid {
+    max-width: 100%;
+    height: auto;
+}
+
+/* TARJETAS */
+
+.tarjeta-producto {
+    border: none;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.10);
+    transition: 0.3s;
+}
+
+.tarjeta-producto:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+}
+
+.tarjeta-producto .card-title {
+    color: #8b3a62;
+}
+
+/* FORMULARIO */
+
+.form-control {
+    border-radius: 8px;
+    padding: 10px;
+}
+
+.form-control:focus {
+    border-color: #8b3a62;
+    box-shadow: 0 0 5px rgba(139,58,98,0.3);
+}
+
+/* PROMOCIONES */
+
+.promo-box {
+    background: #fdf6f9;
+    border-left: 4px solid #8b3a62;
+    border-radius: 8px;
+}
+
+.promo-box h4 {
+    color: #8b3a62;
+}
+
+/* PIE DE PÁGINA */
+
+footer {
+    background: #2f2f2f;
+    color: white;
+}
+
+footer p {
+    margin-bottom: 6px;
+}
+
+/* DISEÑO RESPONSIVO */
+
+@media (max-width: 768px) {
+
+    .encabezado-principal h1 {
+        font-size: 1.7rem;
+    }
+
+    .seccion-hero h2 {
+        font-size: 1.5rem;
+    }
+
+    .caja-contenido {
+        padding: 15px !important;
+    }
+
+    .tarjeta-producto {
+        margin-bottom: 10px;
+    }
+
+    .nav-personalizado {
+        text-align: center;
+    }
+
+    .seccion-hero .btn {
+        width: 100%;
+        margin: 8px 0 !important;
+    }
+}
